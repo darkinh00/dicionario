@@ -1,0 +1,14 @@
+meme_dict = {
+            "CRINGE": "Algo vergonhoso ou constrangedor",
+            "STALKEAR": "Investigar a vida de alguém online",
+             "AURA": "conjunto de elementos sutis que caracterizam dada coisa ou pessoa",
+             "EGO": "núcleo da personalidade de uma pessoa",
+             "ESTUDAR": "adquirir habilidade e/ou conhecimento"
+             }
+
+word = input("Digite uma palavra moderna que você não entende (escreva todo a palavra em letras maiúsculas): ")
+
+if word in meme_dict.keys():
+     print(meme_dict[word])
+else:
+    print("essa palavra nao exite no dicionario")
